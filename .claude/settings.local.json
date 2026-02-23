@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(R_HOME=/Users/zvise/miniconda3/envs/pyimpulse/lib/R /Users/zvise/miniconda3/envs/pyimpulse/bin/python:*)",
+      "Read(//Users/zvise/miniconda3/envs/pyimpulse/bin/**)",
+      "Bash(R_HOME=/Users/zvise/miniconda3/envs/pyimpulse/lib/R PATH=\"/Users/zvise/miniconda3/envs/pyimpulse/bin:$PATH\" /Users/zvise/miniconda3/envs/pyimpulse/lib/R/bin/Rscript /Users/zvise/Desktop/Projects/PyImpulseDE/notebooks/_install_impulsede2.R)",
+      "Bash(# Find libc++ in conda env find /Users/zvise/miniconda3/envs/pyimpulse/lib -name \"\"libc++*\"\")",
+      "Bash(# Check for MacOSX SDK in conda env find /Users/zvise/miniconda3/envs/pyimpulse -name \"\"MacOSX*.sdk\"\" -type d)",
+      "Bash(# Check activation scripts for sysroot/SDK cat /Users/zvise/miniconda3/envs/pyimpulse/etc/conda/activate.d/*.sh)",
+      "Bash(env R_HOME=/Users/zvise/miniconda3/envs/pyimpulse/lib/R PATH=\"/Users/zvise/miniconda3/envs/pyimpulse/bin:/Users/zvise/miniconda3/envs/pyimpulse/lib/R/bin:$PATH\" /Users/zvise/miniconda3/envs/pyimpulse/lib/R/bin/Rscript -e '\noptions\\(repos = c\\(CRAN = \"\"https://cloud.r-project.org\"\"\\)\\)\nif \\(!requireNamespace\\(\"\"remotes\"\", quietly = TRUE\\)\\)\n    install.packages\\(\"\"remotes\"\"\\)\nremotes::install_github\\(\"\"YosefLab/ImpulseDE2\"\", dependencies = FALSE, upgrade = \"\"never\"\"\\)\nlibrary\\(ImpulseDE2\\)\ncat\\(\"\"ImpulseDE2 version:\"\", as.character\\(packageVersion\\(\"\"ImpulseDE2\"\"\\)\\), \"\"\\\\n\"\"\\)\n')",
+      "Bash(env R_HOME=/Users/zvise/miniconda3/envs/pyimpulse/lib/R PATH=\"/Users/zvise/miniconda3/envs/pyimpulse/bin:/Users/zvise/miniconda3/envs/pyimpulse/lib/R/bin:$PATH\" /Users/zvise/miniconda3/envs/pyimpulse/lib/R/bin/Rscript /Users/zvise/Desktop/Projects/PyImpulseDE/notebooks/_install_impulsede2.R)",
+      "Bash(R_HOME=/Users/zvise/miniconda3/envs/pyimpulse/lib/R PATH=\"/Users/zvise/miniconda3/envs/pyimpulse/bin:/Users/zvise/miniconda3/envs/pyimpulse/lib/R/bin:$PATH\" /Users/zvise/miniconda3/envs/pyimpulse/lib/R/bin/Rscript:*)",
+      "Bash(export:*)",
+      "Bash(export PATH=\"/Users/zvise/miniconda3/envs/pyimpulse/bin:/Users/zvise/miniconda3/envs/pyimpulse/lib/R/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH\":*)",
+      "Bash(/Users/zvise/miniconda3/envs/pyimpulse/lib/R/bin/Rscript /Users/zvise/Desktop/Projects/PyImpulseDE/notebooks/_install_impulsede2.R)",
+      "Bash(R_HOME=/Users/zvise/miniconda3/envs/pyimpulse/lib/R PATH=\"/Users/zvise/miniconda3/envs/pyimpulse/bin:/Users/zvise/miniconda3/envs/pyimpulse/lib/R/bin:/usr/bin:/bin:/usr/sbin:/sbin\" /Users/zvise/miniconda3/envs/pyimpulse/lib/R/bin/Rscript:*)",
+      "Bash(# Look in the original source files find /Users/zvise/miniconda3/envs/pyimpulse/lib/R/library/ImpulseDE2 -name \"\"*.R\"\")",
+      "Bash(/Users/zvise/miniconda3/envs/pyimpulse/bin/pip list:*)",
+      "Bash(/Users/zvise/miniconda3/envs/pyimpulse/bin/pip show:*)",
+      "Bash(python3:*)",
+      "Bash(find:*)",
+      "Bash(xargs:*)",
+      "Bash(source:*)",
+      "Bash(/Users/zvise/miniconda3/bin/conda run -n pyimpulse python:*)",
+      "Bash(grep:*)",
+      "Bash(/Users/zvise/miniconda3/envs/pyimpulse/bin/python3:*)",
+      "Bash(/Users/zvise/miniconda3/envs/pyimpulse/bin/jupyter nbconvert:*)"
+    ]
+  }
+}
