@@ -1,4 +1,5 @@
 # Data & model artifacts
+notebooks/cache/
 notebooks/*.h5ad
 notebooks/*.pt
 notebooks/*.csv
@@ -28,3 +29,24 @@ env/
 .vscode/
 .idea/
 *.swp
+
+# --- hardening (data / caches / runtime, repo-wide) ---
+cache/
+trajectory_results/
+*.h5ad
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.parquet
+*.npy
+*.npz
+.DS_Store
+.claude/
+.claude-personal/
+.claudeignore
+.claudesignore
+.pybiomart.sqlite
+*.out
+*.err
